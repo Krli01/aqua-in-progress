@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #3b82f6; /* Standard blue */
+    --color-primary-hover: #2563eb;
+    --color-bg-dark: #111827; /* Dark slate */
+    --color-bg-surface: #1f2937;
+    --color-bg-light: #f3f4f6;
+    --color-text-muted: #9ca3af;
+    --color-border-dark: #374151;
+  }
+}
+
+@layer utilities {
+  .animate-dropdown-enter {
+    animation: dropdown-enter 200ms ease-out forwards;
+  }
+
+  @keyframes dropdown-enter {
+    from {
+      opacity: 0;
+      transform: translateY(-0.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
