@@ -2,6 +2,7 @@
   "common": {
     "home": "Inicio",
     "services": "Servicios",
+    "gallery": "Galería",
     "about": "Sobre Nosotros",
     "faq": "Preguntas Frecuentes",
     "contact": "Contacto"
@@ -23,7 +24,7 @@
   },
   "footer": {
     "tagline": "Creamos espacios de ensueño",
-    "about": "Aqua Remodeling LLC ofrece renovaciones residenciales y comerciales en el sur de Florida con gestión integral de permisos y atención bilingüe.",
+    "about": "Aqua Remodeling LLC ofrece renovaciones residenciales y comerciales en el sur de Florida y atención bilingüe. Ponemos todo nuestro esfuerzo, dedicación y conocimiento para hacer de su proyecto un éxito.",
     "quick_links": {
       "title": "Enlaces Rápidos",
       "home": "Inicio",
@@ -62,6 +63,7 @@
     "intro": "Usa estos enlaces para navegar por las páginas principales de Aqua Remodeling.",
     "home_description": "Vuelve a la página de inicio y descubre nuestros servicios de remodelación.",
     "services_description": "Explora nuestras ofertas de servicios de remodelación y soluciones.",
+    "gallery_description": "Revisa proyectos completados organizados por servicio y estilo.",
     "about_description": "Conoce más sobre Aqua Remodeling y nuestra misión en el sur de Florida.",
     "faq_description": "Consulta respuestas a preguntas comunes sobre remodelación y permisos.",
     "contact_description": "Contacta a nuestro equipo bilingüe para tu próximo proyecto.",
@@ -77,10 +79,17 @@
     "instagram": "Instagram",
     "whatsapp": "WhatsApp"
   },
+  "featured_projects": {
+    "badge": "Nuestro Trabajo",
+    "title": "Proyectos de los que Estamos Orgullosos",
+    "subtitle": "Un vistazo a los espacios que hemos transformado en el sur de Florida — cada detalle cuidado con dedicación.",
+    "cta": "Ver Todos los Proyectos",
+    "cta_hint": "Explora la galería completa, filtrada por servicio"
+  },
   "home": {
     "hero": {
       "title": "Creamos espacios de ensueño con gestión de remodelación sin estrés.",
-      "subtitle": "Aqua Remodeling LLC se encarga de permisos, contratistas y ejecución de calidad para baños, cocinas, plomería, pintura y remodelaciones completas.",
+      "subtitle": "Somos Aqua Remodeling LLC, una empresa dedicada a la renovación, especializada en remodelación residencial y comercial en el sur de Florida. Ponemos todo nuestro esfuerzo, dedicación y conocimiento para hacer de su proyecto un éxito.",
       "cta": "Solicitar Cotización"
     },
     "services": {
@@ -134,6 +143,16 @@
     "title": "Nuestros Servicios",
     "subtitle": "Descubre cómo podemos ayudarte con tu remodelación.",
     "cta": "Solicitar Información",
+    "gallery": {
+      "title": "Nuestros Proyectos",
+      "subtitle": "Filtra proyectos completados por tipo de servicio y observa cómo se transformó cada remodelación.",
+      "intro": "Encuentra el proyecto perfecto para tu próximo baño, cocina, plomería o pintura.",
+      "filter": {
+        "all": "Todos los proyectos",
+        "title": "Filtrar por servicio"
+      },
+      "empty": "Ningún proyecto coincide con este servicio todavía, prueba otro filtro."
+    },
     "bathroom_remodeling": {
       "title": "Remodelación de Baños",
       "description": "Remodelaciones completas de baños con gestión de permisos y coordinación de oficios para evitar complicaciones."

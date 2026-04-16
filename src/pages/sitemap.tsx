@@ -53,6 +53,18 @@ export default function SitemapPage() {
           </Link>
 
           <Link
+            to="/gallery"
+            className="rounded-3xl border border-(--color-border-dark) bg-(--color-bg-surface) p-6 transition hover:border-(--color-primary) hover:bg-(--color-bg-light)"
+          >
+            <h2 className="text-lg font-semibold text-white">
+              {t("common.gallery")}
+            </h2>
+            <p className="mt-2 text-(--color-text-muted) text-sm">
+              {t("sitemap.gallery_description")}
+            </p>
+          </Link>
+
+          <Link
             to="/about"
             className="rounded-3xl border border-(--color-border-dark) bg-(--color-bg-surface) p-6 transition hover:border-(--color-primary) hover:bg-(--color-bg-light)"
           >

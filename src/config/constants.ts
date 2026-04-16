@@ -138,6 +138,7 @@ export const REVIEWS_WIDGET_ID = "";
 export const NAV_LINKS = [
   { key: "home", path: "/" },
   { key: "services", path: "/services" },
+  { key: "gallery", path: "/gallery" },
   { key: "about", path: "/about" },
   { key: "faq", path: "/faq" },
   { key: "contact", path: "/contact" },

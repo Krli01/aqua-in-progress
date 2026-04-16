@@ -5,6 +5,7 @@ import { SocialFab, ScrollToTop } from "./components/common";
 import {
   HomePage,
   ServicesPage,
+  GalleryPage,
   AboutPage,
   ContactPage,
   FAQPage,
@@ -18,6 +19,7 @@ function AppContent() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/services" element={<ServicesPage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/faq" element={<FAQPage />} />

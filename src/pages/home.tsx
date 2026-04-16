@@ -1,6 +1,7 @@
 import { Layout } from "@/components/layout";
 import { HeroSection } from "@/components/sections";
 import { ServicesSection } from "@/components/sections";
+import { FeaturedProjectsSection } from "@/components/sections";
 import { FAQSection } from "@/components/sections";
 import { ContactSection } from "@/components/sections";
 import { SEOHead } from "@/components/common";
@@ -15,6 +16,7 @@ export default function HomePage() {
       />
       <HeroSection />
       <ServicesSection />
+      <FeaturedProjectsSection />
       <FAQSection />
       <ContactSection isHomePage={true} />
     </Layout>

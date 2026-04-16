@@ -2,6 +2,7 @@
   "common": {
     "home": "Home",
     "services": "Services",
+    "gallery": "Gallery",
     "about": "About",
     "faq": "FAQ",
     "contact": "Contact"
@@ -23,7 +24,7 @@
   },
   "footer": {
     "tagline": "We create dream spaces",
-    "about": "Aqua Remodeling LLC delivers South Florida residential and commercial renovations with permit support and bilingual service.",
+    "about": "Aqua Remodeling LLC delivers South Florida residential and commercial renovations with bilingual service. We put all our effort, dedication and knowledge into making your project a success.",
     "quick_links": {
       "title": "Quick Links",
       "home": "Home",
@@ -62,6 +63,7 @@
     "intro": "Use these links to navigate the main pages of Aqua Remodeling.",
     "home_description": "Return to the homepage and discover our renovation services.",
     "services_description": "Explore our remodeling service offerings and solutions.",
+    "gallery_description": "Browse completed projects organized by service and style.",
     "about_description": "Learn more about Aqua Remodeling and our mission in South Florida.",
     "faq_description": "See answers to common remodeling and permit questions.",
     "contact_description": "Get in touch with our bilingual team for your next project.",
@@ -77,10 +79,17 @@
     "instagram": "Instagram",
     "whatsapp": "WhatsApp"
   },
+  "featured_projects": {
+    "badge": "Our Work",
+    "title": "Projects We're Proud Of",
+    "subtitle": "A glimpse into the spaces we've transformed across South Florida — every detail handled with care.",
+    "cta": "See All Projects",
+    "cta_hint": "Browse the full gallery, filtered by service"
+  },
   "home": {
     "hero": {
       "title": "We create dream spaces with stress-free renovation management.",
-      "subtitle": "Aqua Remodeling LLC handles permits, contractors and quality execution for bathrooms, kitchens, plumbing, painting and full remodeling projects.",
+      "subtitle": "Aqua Remodeling LLC is a company dedicated to renovation specialized in residential and commercial remodeling in South Florida. We put all our effort, dedication and knowledge into making your project a success.",
       "cta": "Request a Quote"
     },
     "services": {
@@ -134,6 +143,16 @@
     "title": "Our Services",
     "subtitle": "Discover how we can help you achieve your remodeling goals.",
     "cta": "Request Information",
+    "gallery": {
+      "title": "Our Projects",
+      "subtitle": "Filter our completed projects by service type and see how each remodel came to life.",
+      "intro": "Find the perfect project example for your next bathroom, kitchen, plumbing or painting renovation.",
+      "filter": {
+        "all": "All Projects",
+        "title": "Filter by service"
+      },
+      "empty": "No projects match this service yet, check another filter."
+    },
     "bathroom_remodeling": {
       "title": "Bathroom Remodeling",
       "description": "Full bathroom renovations with permit handling and coordinated trades so clients avoid the stress of multiple contractors."
